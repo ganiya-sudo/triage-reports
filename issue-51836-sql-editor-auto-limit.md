@@ -1,9 +1,13 @@
 # Issue #51836: SQL Editor Auto-Limit Syntax Error
 
 **Issue Link:** [Supabase Issue #51836](https://github.com/supabase/supabase/issues/51836)
+
 **My Investigation Comment:** [Link to my comment](https://github.com/supabase/supabase/issues/51836#issuecomment-6215042957)
+
 **Environment:** Supabase Hosted Dashboard (Chrome, Windows 11, EU-West region)
+
 **Severity:** Low/Medium (UI bug causing invalid SQL generation; workaround available)
+
 **Status:** Resolved (Fixed by Supabase Engineering)
 
 ## 1. Customer Impact
